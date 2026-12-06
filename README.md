@@ -1,4 +1,6 @@
 # FITEC
+<img width="1585" height="978" alt="image" src="https://github.com/user-attachments/assets/29067eca-1958-4e33-bc53-2f749075c220" />
+
 
 Aplicación de escritorio para Windows creada para la materia de **Simulación de Sistemas**. FITEC permite explorar distribuciones de probabilidad, visualizar qué valores incluye un evento y generar muestras reproducibles. El flujo de trabajo se inspira en EasyFit y la base de cálculo proviene de Probviz.
 
