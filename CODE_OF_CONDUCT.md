@@ -40,7 +40,7 @@ pull requests, discussions) and when representing the community in public spaces
 ## Enforcement
 
 Instances of abusive, harassing, or otherwise unacceptable behavior may be
-reported to the maintainers at sanskarpandey2004@gmail.com. All complaints will
+reported privately to the maintainers. All complaints will
 be reviewed and investigated promptly and fairly, with confidentiality respected.
 
 ## Attribution

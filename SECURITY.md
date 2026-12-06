@@ -9,8 +9,8 @@
 
 ## Reporting a vulnerability
 
-**Do not open a public issue for security reports.** Instead email
-sanskarpandey2004@gmail.com with:
+Use private vulnerability reporting on GitHub if it is enabled, or contact
+the maintainers privately. Include the following in your report:
 
 - A description of the issue and its impact
 - Steps to reproduce (minimal script preferred)
